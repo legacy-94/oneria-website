@@ -195,9 +195,16 @@ h1 {
   margin-bottom: 0.75rem;
 }
 
-.privacy-content ul {
+.privacy-content ul,
+.privacy-content ol {
   padding-left: 1.25rem;
   margin-bottom: 0.75rem;
+}
+
+.privacy-content ol li {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
 }
 
 .privacy-content li {
