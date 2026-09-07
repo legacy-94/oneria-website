@@ -24,13 +24,13 @@
 
     <div class="privacy-header">
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 11 juillet 2026</p>
+      <p class="updated">Dernière mise à jour : 7 septembre 2026</p>
     </div>
 
     <div class="privacy-content">
       <p>
         La présente politique de confidentialité décrit la manière dont l'application mobile
-        <strong>Oneria</strong> (<code>com.oneria.app</code>), éditée par <strong>SANSAL</strong>,
+        <strong>Oneria</strong> (<code>com.nevoa.dreams</code>), éditée par <strong>SANSAL</strong>,
         collecte, utilise et protège vos données personnelles, conformément au Règlement Général
         sur la Protection des Données (RGPD) et à la loi Informatique et Libertés.
       </p>
@@ -51,12 +51,18 @@
         <li><strong>Texte des rêves</strong> — contenu que vous saisissez pour obtenir une interprétation par intelligence artificielle.</li>
         <li><strong>Profil d'onboarding</strong> — préférences et informations de personnalisation renseignées lors de votre première utilisation.</li>
         <li><strong>Données d'usage locales</strong> — statistiques, historique du journal de rêves et paramètres stockés sur votre appareil.</li>
-        <li><strong>Identifiant d'appareil</strong> — utilisé par RevenueCat pour la gestion de votre abonnement (essai gratuit de 7 jours, abonnement annuel à 39,90&nbsp;€).</li>
+        <li><strong>Identifiant d'appareil</strong> — utilisé par RevenueCat pour la gestion de votre abonnement (essai gratuit de 7 jours, abonnement annuel à 39,99&nbsp;€).</li>
+        <li><strong>Identifiant publicitaire</strong> — identifiant publicitaire Android (AAID) et événements d'attribution, utilisés pour mesurer nos campagnes publicitaires. Vous pouvez le réinitialiser ou le désactiver à tout moment dans les paramètres de votre appareil.</li>
+        <li><strong>Données d'usage et de mesure d'audience</strong> — événements pseudonymisés (ouverture de l'application, fin de l'onboarding, interprétation générée, abonnement souscrit) et localisation approximative au niveau de la ville, déduite de votre adresse IP par Google Analytics pour Firebase.</li>
+        <li><strong>Microphone</strong> — utilisé uniquement si vous choisissez la saisie vocale. La reconnaissance vocale est assurée par votre système Android ; l'application ne conserve ni ne transmet l'enregistrement audio, seul le texte transcrit est utilisé.</li>
         <li><strong>Données techniques</strong> — informations nécessaires au bon fonctionnement de l'application (version, système d'exploitation).</li>
       </ul>
       <p>
-        Les requêtes d'interprétation sont traitées via l'API Mistral AI, dont la clé d'accès est
-        conservée côté serveur. Vos données ne sont ni revendues ni utilisées à des fins publicitaires.
+        Les requêtes d'interprétation sont traitées via l'API Mistral AI. L'application appelle
+        directement cette API depuis votre appareil, sans serveur intermédiaire : le texte de votre
+        rêve est transmis à Mistral AI via une connexion chiffrée (HTTPS), sans transiter par nos
+        propres serveurs. Nous ne revendons jamais vos rêves ni le contenu que vous saisissez, et
+        ceux-ci ne sont jamais utilisés à des fins publicitaires.
       </p>
 
       <h2>3. Finalités du traitement</h2>
@@ -65,6 +71,8 @@
         <li>Fournir l'interprétation de vos rêves par intelligence artificielle.</li>
         <li>Personnaliser votre expérience (profil, préférences, message du jour).</li>
         <li>Gérer et maintenir votre abonnement via Google Play et RevenueCat.</li>
+        <li>Mesurer l'audience de l'application et améliorer son fonctionnement.</li>
+        <li>Mesurer l'efficacité de nos campagnes publicitaires et attribuer les installations à la campagne qui les a générées.</li>
         <li>Assurer le fonctionnement technique de l'application.</li>
       </ul>
 
@@ -82,11 +90,15 @@
         <li><strong>Mistral AI</strong> (France / Union européenne) — traitement des textes de rêves pour l'interprétation par IA.</li>
         <li><strong>Google Play</strong> — distribution de l'application et gestion des paiements d'abonnement.</li>
         <li><strong>RevenueCat</strong> — gestion technique des abonnements et de l'identifiant appareil.</li>
+        <li><strong>Google Analytics pour Firebase</strong> (Google Ireland Limited) — mesure d'audience et statistiques d'utilisation.</li>
+        <li><strong>TikTok for Business</strong> — mesure et attribution de nos campagnes publicitaires. Cet outil reçoit votre identifiant publicitaire et les événements associés (installation, souscription), mais jamais le contenu de vos rêves.</li>
         <li><strong>Stockage local (Expo / React Native)</strong> — conservation des données du journal et des préférences sur votre appareil.</li>
       </ul>
       <p>
-        Aucune donnée n'est vendue, louée ou cédée à des tiers à des fins commerciales ou publicitaires.
-        Oneria n'affiche aucune publicité dans l'application.
+        Oneria n'affiche aucune publicité dans l'application, et le contenu de vos rêves n'est jamais
+        vendu, loué ni cédé à des tiers. En revanche, votre identifiant publicitaire et les événements
+        d'attribution correspondants sont partagés avec TikTok for Business à des fins de mesure
+        publicitaire, comme décrit ci-dessus.
       </p>
 
       <h2>6. Durée de conservation</h2>
@@ -128,20 +140,23 @@
       <h2>8. Sécurité</h2>
       <p>
         Nous mettons en œuvre des mesures techniques et organisationnelles appropriées pour protéger
-        vos données contre tout accès non autorisé, perte ou divulgation. La clé API Mistral est
-        stockée exclusivement côté serveur et n'est jamais exposée dans l'application.
+        vos données contre tout accès non autorisé, perte ou divulgation. Tous les échanges entre
+        l'application et ses sous-traitants passent par des connexions chiffrées (HTTPS). Aucune
+        transmission sur Internet ne pouvant être garantie totalement sûre, nous vous invitons à ne
+        pas saisir dans l'application d'informations que vous jugez particulièrement sensibles.
       </p>
 
       <h2>9. Transferts hors Union européenne</h2>
       <p>
-        Les principaux sous-traitants (Mistral AI) sont basés en France ou dans l'Union européenne.
-        En cas de transfert vers un pays tiers, nous veillons à ce que des garanties appropriées
-        soient mises en place conformément au RGPD.
+        Mistral AI est basé en France. Google et TikTok for Business peuvent traiter certaines
+        données en dehors de l'Union européenne ; ces transferts sont encadrés par les clauses
+        contractuelles types de la Commission européenne et les garanties prévues par ces
+        prestataires conformément au RGPD.
       </p>
 
       <h2>10. Mineurs</h2>
       <p>
-        L'application Oneria n'est pas destinée aux enfants de moins de 16 ans.
+        L'application Oneria est réservée aux personnes âgées de 18 ans et plus.
         Nous ne collectons pas sciemment de données personnelles concernant des mineurs.
       </p>
 
